@@ -5,6 +5,11 @@ var addressPoints = [
     17.6387436
   ],
   [
+    "Birmingham, United Kingdom",
+    52.4948994,
+    -1.8518439
+  ],
+  [
     "Lucca, Italy",
     44.0177639,
     10.45443
@@ -36,8 +41,8 @@ var addressPoints = [
   ],
   [
     "Montpellier, France",
-    43.6112422,
-    3.8767337
+    43.6114738,
+    3.8768598
   ],
   [
     "Brussels, Belgium",
